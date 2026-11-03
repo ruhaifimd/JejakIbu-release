@@ -1,12 +1,10 @@
 {
-  "versi": "0.2.0",
+  "versi": "0.2.1",
   "rangkaMin": 1,
-  "fail": "kod-0.2.0.json",
-  "sha256": "91990f3541c63eca91c0bfb3188a2213d65f4d5cad09070d6a2c2a4b06e7b213",
+  "fail": "kod-0.2.1.json",
+  "sha256": "86fd0782be978e0fe9a2272761b817d5265ef372983f7c6820481e9b43abbcbf",
   "nota": [
-    "Laporan: graf pesakit kini ikut bulan bersalin, bukan tarikh didaftarkan.",
-    "Butang Kemas kini untuk PIC di Tetapan & Akses (Versi sistem).",
-    "Menu Sheet: Kemas kini kod, dan Kembali ke versi sebelum."
+    "Versi ujian butang Kemas kini (tiada perubahan fungsi)."
   ],
-  "tandatangan": "MkHntn+iG0zbT14wigen4Zww3FGbGh6Ukv4U2/m4UZ6QMEZCbDQribnPxT2VlTdURQpDzxCDUjv6588mNiAnDg=="
+  "tandatangan": "sDwLiCCI1hKG2FswXolENRoMBARAqSrdTYmo3KTfnhJelrAozDY3GQLWupuFM87tazoPjhSjnhKQorXD4XdqBw=="
 }
