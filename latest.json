@@ -1,12 +1,10 @@
 {
-  "versi": "0.2.5",
+  "versi": "0.2.6",
   "rangkaMin": 1,
-  "fail": "kod-0.2.5.json",
-  "sha256": "60ee55f217dc084afd76eaae202badd20a0b40bd4c6246bcc6179930befea8e7",
+  "fail": "kod-0.2.6.json",
+  "sha256": "c036cae9d7b419e8e49dd7958da47e6ce68f41cd0aa4a76b7a7d60a67298cf6e",
   "nota": [
-    "Overt DM kini ada jadual yang sama seperti GDM: ujian 6 minggu selepas bersalin dan saringan tahunan. Status terus Aktif.",
-    "Untuk Overt DM, ujian 6 minggu boleh OGTT atau HbA1c. GDM kekal OGTT.",
-    "Laporan: Overt DM dikira berasingan daripada KPI GDM, dengan liputan ujian 6 minggu (OGTT atau HbA1c)."
+    "Borang daftar: kotak Hipertensi, Hiperlipidemia, Anemia dan pilihan lain kini sama tinggi dengan kotak lain."
   ],
-  "tandatangan": "drRNss/WKCwgYry+Jt+yXvI9Pv7UGiZB2crpohixZ5vqmckUKEYVPyYgz0fzUOZsQNGX2GTBX23/TL+59OQ/Cg=="
+  "tandatangan": "IGwHTgFK2n1qx+OquOu5CiiCD/SVNFzMpbkwgavmN+zt3dT3m1AU9tGuP2JssVZ6qIcGvIbUmvq5FvxYMUllCw=="
 }
