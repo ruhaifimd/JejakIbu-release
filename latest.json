@@ -1,10 +1,12 @@
 {
-  "versi": "0.2.4",
+  "versi": "0.2.5",
   "rangkaMin": 1,
-  "fail": "kod-0.2.4.json",
-  "sha256": "bba55b9cf971c1b65374313f4533761ca84817bed4ca00042cfb511f6a2ed700",
+  "fail": "kod-0.2.5.json",
+  "sha256": "60ee55f217dc084afd76eaae202badd20a0b40bd4c6246bcc6179930befea8e7",
   "nota": [
-    "Profil pesakit: keputusan yang dibatalkan tidak lagi dipaparkan. Rekod audit kekal dalam Sheet."
+    "Overt DM kini ada jadual yang sama seperti GDM: ujian 6 minggu selepas bersalin dan saringan tahunan. Status terus Aktif.",
+    "Untuk Overt DM, ujian 6 minggu boleh OGTT atau HbA1c. GDM kekal OGTT.",
+    "Laporan: Overt DM dikira berasingan daripada KPI GDM, dengan liputan ujian 6 minggu (OGTT atau HbA1c)."
   ],
-  "tandatangan": "bE07JPbMol4RAi5q90KZKKWgKxSaFGu8XPY5Fk2JDERyo9Qt8xkd7ddrfBxzWoCoD0qNNPj1/mfUPgFaBvs+BQ=="
+  "tandatangan": "drRNss/WKCwgYry+Jt+yXvI9Pv7UGiZB2crpohixZ5vqmckUKEYVPyYgz0fzUOZsQNGX2GTBX23/TL+59OQ/Cg=="
 }
