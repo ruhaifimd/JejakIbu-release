@@ -1,10 +1,10 @@
 {
-  "versi": "0.2.3",
+  "versi": "0.2.4",
   "rangkaMin": 1,
-  "fail": "kod-0.2.3.json",
-  "sha256": "510a150de8ba742d7a93bb130404082017f7de29a237ecba0a64866468c2582c",
+  "fail": "kod-0.2.4.json",
+  "sha256": "bba55b9cf971c1b65374313f4533761ca84817bed4ca00042cfb511f6a2ed700",
   "nota": [
-    "Borang daftar: penerangan panjang di bawah medan Diagnosis dibuang."
+    "Profil pesakit: keputusan yang dibatalkan tidak lagi dipaparkan. Rekod audit kekal dalam Sheet."
   ],
-  "tandatangan": "Svazmxhh3WwyJd9ydRm/FPqW2rk9/5pAUmchHo067OG07Uvz2BwbPosz5OUxo38NcoXm1MwxqKe+K7sj3t8iAw=="
+  "tandatangan": "bE07JPbMol4RAi5q90KZKKWgKxSaFGu8XPY5Fk2JDERyo9Qt8xkd7ddrfBxzWoCoD0qNNPj1/mfUPgFaBvs+BQ=="
 }
