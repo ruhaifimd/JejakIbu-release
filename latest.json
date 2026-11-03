@@ -1,10 +1,13 @@
 {
-  "versi": "0.2.1",
+  "versi": "0.2.2",
   "rangkaMin": 1,
-  "fail": "kod-0.2.1.json",
-  "sha256": "86fd0782be978e0fe9a2272761b817d5265ef372983f7c6820481e9b43abbcbf",
+  "fail": "kod-0.2.2.json",
+  "sha256": "4d36650faa2bff6a3c5a6c2e4d507b5fffb70c753bfc6228595b6cebe92b0c58",
   "nota": [
-    "Versi ujian butang Kemas kini (tiada perubahan fungsi)."
+    "Medan baharu 'Diagnosis semasa hamil': GDM atau Overt DM.",
+    "Overt DM: tiada OGTT 6 minggu dan saringan tahunan; status terus Dirujuk klinik DM (CPG Diabetes in Pregnancy 2017).",
+    "Overt DM tidak dikira dalam KPI OGTT; bilangannya dipapar dalam Laporan. Lajur Diagnosis ditambah dalam CSV.",
+    "Label status 'Dijeda' ditukar kepada 'Ditangguhkan (hamil semula)'."
   ],
-  "tandatangan": "sDwLiCCI1hKG2FswXolENRoMBARAqSrdTYmo3KTfnhJelrAozDY3GQLWupuFM87tazoPjhSjnhKQorXD4XdqBw=="
+  "tandatangan": "4KMfR19Ay0kDfgBa971FGk8k8s5NGbu67RUMKZj1foX9BYWhTVdmIlK07CPNp2PqzMT+vQiEGj7UpT+oaIzJDg=="
 }
