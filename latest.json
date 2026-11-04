@@ -1,10 +1,15 @@
 {
-  "versi": "0.2.6",
+  "versi": "0.2.7",
   "rangkaMin": 1,
-  "fail": "kod-0.2.6.json",
-  "sha256": "c036cae9d7b419e8e49dd7958da47e6ce68f41cd0aa4a76b7a7d60a67298cf6e",
+  "fail": "kod-0.2.7.json",
+  "sha256": "eead162bd1406d22f451aa9834a8b37fce75ae990e1342f7ea67a187e51db9c8",
   "nota": [
-    "Borang daftar: kotak Hipertensi, Hiperlipidemia, Anemia dan pilihan lain kini sama tinggi dengan kotak lain."
+    "Perlu Tindakan: setiap baris tunjuk bilangan hari terlepas atau berbaki (cth 'Terlepas 34 hari').",
+    "Zon 8–14 hari dilipat ke 'Akan datang'. 'Semua' kini sama dengan nombor di sidebar.",
+    "Butang WhatsApp dengan mesej peringatan siap ditulis. 'Hubungi' ditukar kepada 'Telefon'.",
+    "'Status hubungan' kini 'Hasil hubungan': satu ketik terus simpan, label dalam BM.",
+    "Kiraan '3/6 dihubungi' bagi setiap zon. Ibu yang sahkan hadir dimalapkan.",
+    "Butang lebih besar untuk telefon, dan nama tidak lagi bercantum dengan maklumat lain."
   ],
-  "tandatangan": "IGwHTgFK2n1qx+OquOu5CiiCD/SVNFzMpbkwgavmN+zt3dT3m1AU9tGuP2JssVZ6qIcGvIbUmvq5FvxYMUllCw=="
+  "tandatangan": "y7aUIgsaYiluLJAW7aQkzxJAPeHFRGPZD+NvA1mocDrCHrt11OfOoChAfp3qUVByccCQUVJzdFw86AVhbkOHAA=="
 }
