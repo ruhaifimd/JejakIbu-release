@@ -1,15 +1,11 @@
 {
-  "versi": "0.2.7",
+  "versi": "0.2.8",
   "rangkaMin": 1,
-  "fail": "kod-0.2.7.json",
-  "sha256": "eead162bd1406d22f451aa9834a8b37fce75ae990e1342f7ea67a187e51db9c8",
+  "fail": "kod-0.2.8.json",
+  "sha256": "0cdf0bd06a91fb90e0234dbb60f8e7a85c5c1fd20baef7896338ef3cfb1b64e7",
   "nota": [
-    "Perlu Tindakan: setiap baris tunjuk bilangan hari terlepas atau berbaki (cth 'Terlepas 34 hari').",
-    "Zon 8–14 hari dilipat ke 'Akan datang'. 'Semua' kini sama dengan nombor di sidebar.",
-    "Butang WhatsApp dengan mesej peringatan siap ditulis. 'Hubungi' ditukar kepada 'Telefon'.",
-    "'Status hubungan' kini 'Hasil hubungan': satu ketik terus simpan, label dalam BM.",
-    "Kiraan '3/6 dihubungi' bagi setiap zon. Ibu yang sahkan hadir dimalapkan.",
-    "Butang lebih besar untuk telefon, dan nama tidak lagi bercantum dengan maklumat lain."
+    "Nama app kini 'Jejak Ibu' (dengan jarak), termasuk menu Sheet, e-mel dan mesej jemputan.",
+    "Ikon baharu Jejak Ibu: ibu memeluk bayi, dengan tanda susulan. Dipapar di sidebar, halaman log masuk dan tab pelayar."
   ],
-  "tandatangan": "y7aUIgsaYiluLJAW7aQkzxJAPeHFRGPZD+NvA1mocDrCHrt11OfOoChAfp3qUVByccCQUVJzdFw86AVhbkOHAA=="
+  "tandatangan": "WAbzInoWturroi7gXfKeby7yVPcPAU/QY61HxZy3GomVghImXfqiyd31XK3Y6gmpLQ6rCq4K94Bk+Ck5qdygAw=="
 }
